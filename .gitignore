@@ -1,0 +1,34 @@
+# 输出目录（模型和检查点）
+output/
+
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 打包文件
+*.egg
+*.egg-info/
+dist/
+build/
+
+# IDE 配置文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 临时文件
+*.tmp
+.DS_Store
+
+# 环境文件
+.env
+.venv
+venv/
+ENV/
+
+
+
